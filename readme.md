@@ -14,7 +14,4 @@ Data Sources:
 - US Census Bureau (https://data.census.gov/profile/Baltimore_city,_Maryland?g=050XX00US24510)  
 
 In order to see output, launch R and run:  
-census_fetch.R
-census_clean.R
-analysis.R
-plot.r
+census_fetch.R, census_clean.R, analysis.R, plot.r
