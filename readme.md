@@ -14,4 +14,14 @@ Data Sources:
 - US Census Bureau (https://data.census.gov/profile/Baltimore_city,_Maryland?g=050XX00US24510)  
 
 In order to see output, launch R and run:  
-census_fetch.R, census_clean.R, analysis.R, plot.r
+census_fetch.R
+census_clean.R
+analysis.R
+plot.r
+
+QGIS was used for visualization purposes, refrence QGIS Analysis/qgis_analysis.qgz
+
+This QGIS file imports output/baltimore_tracts_r5r_food_access.geojson and creates choropleth map visualizations for:
+- BRT Food Access Score Gain (%)
+- LRT Food Access Score Gain (%)
+- LRT Diff BRT Food Access Score Gain (%)
